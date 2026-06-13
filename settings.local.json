@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__plugin_context-mode_context-mode__ctx_batch_execute",
+      "mcp__plugin_context-mode_context-mode__ctx_execute",
+      "PowerShell(npx skills add https://github.com/dylantarre/animation-principles --skill framer-motion)",
+      "PowerShell(npx skills add https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)",
+      "PowerShell(Remove-Item *)",
+      "Bash(npx -y skills add greensock/gsap-skills -l)",
+      "Bash(npx -y skills add cloudai-x/threejs-skills -l)",
+      "Bash(npx -y skills add enzed/r3f-skills -l)",
+      "Bash(claude plugin *)"
+    ]
+  }
+}

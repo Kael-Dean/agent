@@ -1,0 +1,14 @@
+# dependencies (restore with: npm install)
+node_modules/
+
+# Claude Code credentials — never commit
+.credentials.json
+mcp-needs-auth-cache.json
+
+# local user config that may hold API keys
+skills/lesson-plan-docx/scripts/config.json
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.log
